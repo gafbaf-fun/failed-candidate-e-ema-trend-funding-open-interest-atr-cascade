@@ -1,0 +1,90 @@
+{
+  "allow_eval": false,
+  "archive_cutoff_ms": 1797560665674,
+  "end": "2023-12-31",
+  "event_run_dir": "data/candidate_d/events/2021-12-01-2023-12-31-1797560665674",
+  "event_run_output_hash": "be79e82cd50b5e757d93fcbd968b46a97ea9d880aaa554cbfe9bed801af68eca",
+  "files": {
+    "candidate_d_dev_registry.md": "ed873f4785bf3bd88c0089180292ba8757aada1254e7d156ef55708fa73ce5cf",
+    "d_bars.py": "fd5364f8636b47b5b72432262cec20040ed34b0d20e52edaaa708fc6daa0c2b4",
+    "d_events.py": "d03f4e8dbb2f608f757ceda47515e7319f92d7d715dde5e1356283a09c83a82e",
+    "d_funding.py": "de3ec79d6fcabfae16f9d57184bfd076ff79d49e24585108cb02ea0559b421b6",
+    "d_sim.py": "9995b2bdb07935f33648f822120c2b7d1e4c1c723d04f8e264c61c0e2d8b0605",
+    "d_spy.py": "2b3c2722f9681e14585509d73b2fe1c5743ecd9ceb2ecb3bd5330bbfd479069c",
+    "d_stats.py": "e38a5ef8b8b17913fff88038ff0d936759f6cc9167415b913f360920d0701c0c",
+    "d_study.py": "0b3307696224f9fe84bc07e17b99c8ebd5c516017eef4ba4591677cc872ef996",
+    "d_votes.py": "8977e76bfe424f78a8842bdf169e757500e291ba002b8a4fc627c2d8f7ee7b1a"
+  },
+  "market_data_diagnostics": {
+    "BTCUSDT/perp/2022-06-23": {
+      "main": "f6d90331f298ddb6635b3f50974ae630be3cd57fb3e703822ba6e888e1b999e2",
+      "reason": "30m mismatch at 1656010800000",
+      "reference": "9cdeb2eb3b996716da523317a4b7b700a48ca308b989bb5b7773011f46d99a78"
+    },
+    "BTCUSDT/perp/2022-07-04": {
+      "main": "809f95cecc5a2a774e9b8d9d8105c6f49cdb719d8127a2ffd03d8979bece2d7f",
+      "reason": "30m mismatch at 1656934200000",
+      "reference": "a460ec1d324e927993492b7431be55d852687a19e1a00e1a8f465b4c480f0b93"
+    },
+    "BTCUSDT/perp/2023-11-14": {
+      "main": "a6905a6760b201a9103318fd0c50bc72ab7e859a9e4a47529d71b3f443413292",
+      "reason": "30m mismatch at 1699961400000",
+      "reference": "fa1373b727e2800bfef72147bc79a05be19d6d3413831422b3f8972d8c4b7032"
+    },
+    "BTCUSDT/spot/2021-12-24": "no snapshot at cutoff",
+    "BTCUSDT/spot/2023-03-24": "no snapshot at cutoff",
+    "ETHUSDT/perp/2022-05-01": {
+      "main": "c2ecdd74e139cf0e383ec3bf0088352a07ad9759b018683368181b2faff05d57",
+      "reason": "30m mismatch at 1651444200000",
+      "reference": "4ed0290c1e6ab1cd191da94e5673f53fb836b5e4450a91ec8f086989524446b9"
+    },
+    "ETHUSDT/perp/2022-06-23": {
+      "main": "69bf58f93a4010b5a3f9418d3e3cd4d992daf3f45a8c0a4ae0a32d0d60b6bd7f",
+      "reason": "30m mismatch at 1656010800000",
+      "reference": "ea4cdbaababbb2b76d419ce57f8fa2b07b720812ed4ab40981089625f9b65c33"
+    },
+    "ETHUSDT/perp/2022-07-04": {
+      "main": "335f2e49c5a3ee69dcaaf828e2a85d8150e4fdf7208d1d70d66640592094f87f",
+      "reason": "30m mismatch at 1656934200000",
+      "reference": "26b1780e6ac3dca3c160c9cc1aafbce3fad9cbcb29e20061e875e7648b11657f"
+    },
+    "ETHUSDT/perp/2023-11-14": {
+      "main": "c2359c9c8fe75032e6a994be89f444364deff7813377a7be62a0c0f3bb25d3e5",
+      "reason": "30m mismatch at 1699961400000",
+      "reference": "56c716949fd4860d7f24cd5c4363e0097ff62cd80f50cd05e0f83f29e4637939"
+    },
+    "ETHUSDT/spot/2021-12-24": "no snapshot at cutoff",
+    "ETHUSDT/spot/2023-03-24": "no snapshot at cutoff"
+  },
+  "market_data_sources_count": 6116,
+  "outputs": {
+    "equity_curves.csv": "183af6f8a68378bc0988a6a313a3cb192dd8119965507cd079393293de5d9cf5",
+    "returns_matrix.csv": "160abf425d31ea65f927c3b726432bef2dc12c6e3e591fc1b691c2e5f64105e2",
+    "study_results.json": "d6e23d17d08a0bedd79fd0a791a168522f8ffebe252615d452934f8e870e9582"
+  },
+  "params": {
+    "block_len": 10,
+    "n_boot": 5000,
+    "seed": 42
+  },
+  "runtime": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "python": "3.12.16"
+  },
+  "spy_cutoff_ms": 1797561773542,
+  "spy_provenance": {
+    "count": 523,
+    "cutoff_ms": 1797561773542,
+    "end": "2023-12-29",
+    "folder": "data/candidate_d/spy/2021-12-01-2023-12-31",
+    "match": "exact",
+    "parquet_hash": "2209a9cb37cdbbc08fdf6f20b2da2b176a3149834504f8640008353387e1cc25",
+    "payload_hash": "72fa2c18776531c665aaf0a3bd7c32aa3c8df6b5bcdb87fdc488311715122299",
+    "received_ms": 1797559891180,
+    "snapshot_path": "data/candidate_d/spy/2021-12-01-2023-12-31/1797559891180",
+    "source": "yfinance:SPY",
+    "start": "2021-12-01"
+  },
+  "start": "2021-12-01"
+}

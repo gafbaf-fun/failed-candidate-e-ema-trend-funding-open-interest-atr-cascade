@@ -1,0 +1,139 @@
+{
+  "allow_eval": false,
+  "archive_cutoff_ms": 1797569637907,
+  "end": "2023-12-31",
+  "event_v2_run_dir": "data/candidate_d/events_v2/2021-12-01-2023-12-31-1797569637907",
+  "event_v2_run_output_hash": "fc4083218c117da5339fb0bb96babfef0e1913c59473c58e156bca35d2026509",
+  "files": {
+    "candidate_d_v2_registry.md": "92c2650e4bc9b15916c235d4e5ec9d4b20788c788b7b724ac016a570a174d5be",
+    "d_bars.py": "fd5364f8636b47b5b72432262cec20040ed34b0d20e52edaaa708fc6daa0c2b4",
+    "d_funding.py": "de3ec79d6fcabfae16f9d57184bfd076ff79d49e24585108cb02ea0559b421b6",
+    "d_sim.py": "9995b2bdb07935f33648f822120c2b7d1e4c1c723d04f8e264c61c0e2d8b0605",
+    "d_spy.py": "2b3c2722f9681e14585509d73b2fe1c5743ecd9ceb2ecb3bd5330bbfd479069c",
+    "d_stats.py": "e38a5ef8b8b17913fff88038ff0d936759f6cc9167415b913f360920d0701c0c",
+    "d_v2_signals.py": "1b5d4dfe022350caeff7697c1737daaf0165f7de69746c3ba646a251890d6c0e",
+    "d_v2_study.py": "8f0f174d6ef5abc56667e161dfefdeb09ee43436ff31d85107b601deb0d975ce",
+    "d_votes.py": "8977e76bfe424f78a8842bdf169e757500e291ba002b8a4fc627c2d8f7ee7b1a"
+  },
+  "market_data_diagnostics": {
+    "BTCUSDT/perp/2022-06-23": {
+      "main": "f6d90331f298ddb6635b3f50974ae630be3cd57fb3e703822ba6e888e1b999e2",
+      "reason": "30m mismatch at 1656010800000",
+      "reference": "9cdeb2eb3b996716da523317a4b7b700a48ca308b989bb5b7773011f46d99a78"
+    },
+    "BTCUSDT/perp/2022-07-04": {
+      "main": "809f95cecc5a2a774e9b8d9d8105c6f49cdb719d8127a2ffd03d8979bece2d7f",
+      "reason": "30m mismatch at 1656934200000",
+      "reference": "a460ec1d324e927993492b7431be55d852687a19e1a00e1a8f465b4c480f0b93"
+    },
+    "BTCUSDT/perp/2023-11-14": {
+      "main": "a6905a6760b201a9103318fd0c50bc72ab7e859a9e4a47529d71b3f443413292",
+      "reason": "30m mismatch at 1699961400000",
+      "reference": "fa1373b727e2800bfef72147bc79a05be19d6d3413831422b3f8972d8c4b7032"
+    },
+    "BTCUSDT/spot/2021-12-24": "no snapshot at cutoff",
+    "BTCUSDT/spot/2023-03-24": "no snapshot at cutoff",
+    "ETHUSDT/perp/2022-05-01": {
+      "main": "c2ecdd74e139cf0e383ec3bf0088352a07ad9759b018683368181b2faff05d57",
+      "reason": "30m mismatch at 1651444200000",
+      "reference": "4ed0290c1e6ab1cd191da94e5673f53fb836b5e4450a91ec8f086989524446b9"
+    },
+    "ETHUSDT/perp/2022-06-23": {
+      "main": "69bf58f93a4010b5a3f9418d3e3cd4d992daf3f45a8c0a4ae0a32d0d60b6bd7f",
+      "reason": "30m mismatch at 1656010800000",
+      "reference": "ea4cdbaababbb2b76d419ce57f8fa2b07b720812ed4ab40981089625f9b65c33"
+    },
+    "ETHUSDT/perp/2022-07-04": {
+      "main": "335f2e49c5a3ee69dcaaf828e2a85d8150e4fdf7208d1d70d66640592094f87f",
+      "reason": "30m mismatch at 1656934200000",
+      "reference": "26b1780e6ac3dca3c160c9cc1aafbce3fad9cbcb29e20061e875e7648b11657f"
+    },
+    "ETHUSDT/perp/2023-11-14": {
+      "main": "c2359c9c8fe75032e6a994be89f444364deff7813377a7be62a0c0f3bb25d3e5",
+      "reason": "30m mismatch at 1699961400000",
+      "reference": "56c716949fd4860d7f24cd5c4363e0097ff62cd80f50cd05e0f83f29e4637939"
+    },
+    "ETHUSDT/spot/2021-12-24": "no snapshot at cutoff",
+    "ETHUSDT/spot/2023-03-24": "no snapshot at cutoff"
+  },
+  "market_data_sources_count": 6116,
+  "outputs": {
+    "equity_curves.csv": "a81997021adfce4c8122c506c5a1ee6829b2aaadea7ef76bc681b9c15a4df953",
+    "returns_matrix.csv": "dedf1057d22ce464cb631cc6262135ffc931f35a9129595321879341dd09ddbe",
+    "study_results.json": "a0bd46fed439ec7abc84313112c95b355a87ed58c55c1843809e56c4b5a4ab55"
+  },
+  "params": {
+    "block_len": 10,
+    "n_boot": 5000,
+    "seed": 42
+  },
+  "runtime": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "python": "3.12.16"
+  },
+  "signal_version": "v2",
+  "spy_cutoff_ms": 1797570385207,
+  "spy_provenance": {
+    "count": 523,
+    "cutoff_ms": 1797570385207,
+    "end": "2023-12-29",
+    "folder": "data/candidate_d/spy/2021-12-01-2023-12-31",
+    "match": "exact",
+    "parquet_hash": "2209a9cb37cdbbc08fdf6f20b2da2b176a3149834504f8640008353387e1cc25",
+    "payload_hash": "72fa2c18776531c665aaf0a3bd7c32aa3c8df6b5bcdb87fdc488311715122299",
+    "received_ms": 1797559891180,
+    "snapshot_path": "data/candidate_d/spy/2021-12-01-2023-12-31/1797559891180",
+    "source": "yfinance:SPY",
+    "start": "2021-12-01"
+  },
+  "start": "2021-12-01",
+  "v1_provenance": {
+    "manifest_outputs": {
+      "equity_curves.csv": "183af6f8a68378bc0988a6a313a3cb192dd8119965507cd079393293de5d9cf5",
+      "returns_matrix.csv": "160abf425d31ea65f927c3b726432bef2dc12c6e3e591fc1b691c2e5f64105e2",
+      "study_results.json": "d6e23d17d08a0bedd79fd0a791a168522f8ffebe252615d452934f8e870e9582"
+    },
+    "n_v1_trials": 24,
+    "returns_matrix_hash": "160abf425d31ea65f927c3b726432bef2dc12c6e3e591fc1b691c2e5f64105e2",
+    "study_results_hash": "d6e23d17d08a0bedd79fd0a791a168522f8ffebe252615d452934f8e870e9582",
+    "v1_study_dir": "data/candidate_d/studies/2021-12-01-2023-12-31-1797562026597",
+    "v1_trial_columns": [
+      "single_only__long_spot",
+      "two_plus__long_spot",
+      "any_signal__long_spot",
+      "single_only__spot_long_perp_short",
+      "two_plus__spot_long_perp_short",
+      "any_signal__spot_long_perp_short",
+      "single_only__perp_both",
+      "two_plus__perp_both",
+      "any_signal__perp_both",
+      "single_only__spot_long_perp_short__friction_2x",
+      "two_plus__spot_long_perp_short__friction_2x",
+      "any_signal__spot_long_perp_short__friction_2x",
+      "single_only__spot_long_perp_short__delay_5m",
+      "two_plus__spot_long_perp_short__delay_5m",
+      "any_signal__spot_long_perp_short__delay_5m",
+      "single_only__spot_long_perp_short__delay_30m",
+      "two_plus__spot_long_perp_short__delay_30m",
+      "any_signal__spot_long_perp_short__delay_30m",
+      "logo_drop_flow_group_slps__any_signal",
+      "logo_drop_flow_group_slps__two_plus",
+      "logo_drop_positioning_slps__any_signal",
+      "logo_drop_positioning_slps__two_plus",
+      "logo_drop_cross_slps__any_signal",
+      "logo_drop_cross_slps__two_plus"
+    ],
+    "v1_window": {
+      "active_end_date": "2023-12-29",
+      "active_start_date": "2022-01-31",
+      "end": "2023-12-31",
+      "first_eligible_open_ms": 1643500800000,
+      "n_spy_sessions": 482,
+      "start": "2021-12-01",
+      "window_end_ms": 1703883600000,
+      "window_start_ms": 1643662800000
+    }
+  },
+  "v1_study_dir": "data/candidate_d/studies/2021-12-01-2023-12-31-1797562026597"
+}
